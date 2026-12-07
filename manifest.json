@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "version": "2.6.1",
+  "version": "2.6.2",
   "name": "Minimalist Hibiscus Tea",
-  "description": "Minimalist Hibiscus Tea by mykeura",
+  "description": "A minimal Chrome theme: soft rose frame, pale blush surfaces, warm gray text.",
   "author": "Miguel Euraque",
   "theme": {
     "colors": {
