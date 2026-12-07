@@ -4,7 +4,7 @@ A minimal Chrome theme in a soft, rosy palette, by Miguel Euraque.
 
 A soft rose frame, a pale blush toolbar and new tab page, and warm gray text. It carries the rosy red of hibiscus tea, softened so nothing about it feels loud.
 
-![Minimalist Hibiscus Tea Theme Preview](images/preview.png)
+![Minimalist Hibiscus Tea Theme Preview](images/preview.jpg)
 
 ![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg?style=flat-square)
 
